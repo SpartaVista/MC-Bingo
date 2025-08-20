@@ -1,0 +1,1 @@
+python\python.exe bingo_gui3.py
